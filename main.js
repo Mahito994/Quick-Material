@@ -11,12 +11,18 @@ function createWindow() {
     height: 670,
     resizable: false,
     autoHideMenuBar: true,
-    icon: path.join(__dirname, 'logo', 'favicon.ico'),
+    backgroundColor: '#141316',
+    show: false,
+    icon: path.join(__dirname, 'media', 'favicon.ico'),
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),
       nodeIntegration: false,
       contextIsolation: true
     }
+  });
+
+  win.once('ready-to-show', () => {
+    win.show();
   });
 
   win.loadFile('index.html');
