@@ -38,7 +38,7 @@ You can install **Quick-Material** in two different ways depending on whether yo
 
 ### Method 1 — Download the Executable (Recommended)
 
-1. Go to the [Releases](https://github.com/Mahito994/Quick-Material/releases) page of this repository
+1. Go to the [Releases](https://github.com/Mahito994/Quick-Material/releases/latest/) page of this repository
 2. Download the latest setup `.exe` file
 3. Run the installer/executable
 
